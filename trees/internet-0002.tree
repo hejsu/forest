@@ -3,6 +3,5 @@
 \author{epoche}
 
 \p{
-  TCP Socket communication is a suite of API to establish a connection and communicate with other.
-  In [CS144 Sponge Lab 1: Webget](sponge-0002) it used to implement the webget. 
+  The TCP socket API lets applications establish a connection and exchange data.
 }

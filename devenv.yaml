@@ -1,0 +1,3 @@
+inputs:
+  forester:
+    url: sourcehut:~jonsterling/ocaml-forester/6.0

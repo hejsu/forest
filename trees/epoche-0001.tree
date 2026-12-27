@@ -3,13 +3,7 @@
 \author{epoche}
 
 \p{
-  This is my forest, which is [a way of organizing notes](https://www.jonmsterling.com/jms-005P.xml). Here is [a list of other websites organized as forests](https://www.jonmsterling.com/jms-009H.xml). Some of the contents here:
-}
-
-\ul{
-  \li{[Sponge Lab Notes](sponge-0001)}
-  % \li{[Functional Red-Black Tree Implementation](ocmst-0001)}
-  \li{[Move Semantics in cpp](move-0001)}
+  This is my forest, which is [a way of organizing notes](https://www.jonmsterling.com/jms-005P.xml). Here is [a list of other websites organized as forests](https://www.jonmsterling.com/jms-009H.xml).
 }
 
 \p{

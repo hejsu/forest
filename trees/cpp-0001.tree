@@ -6,8 +6,6 @@
   Reference is the alias of a variable, the aliases refer to a same data in the memory with the variable.
 }
 
-\transclude{move-0001}
-
 \transclude{tplt-0001}
 
 \transclude{raii-0001}
