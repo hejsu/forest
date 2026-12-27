@@ -1,6 +1,7 @@
 { inputs, pkgs, ... }:
 let
-  forester = inputs.forester.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  # Use the native build; the x86_64-linux default cross-compiles OCaml for musl.
+  forester = inputs.forester.legacyPackages.${pkgs.stdenv.hostPlatform.system}.forester;
   base = "${forester}/share/forester/themes/default";
   theme = ./istheme/v6;
 in
