@@ -1,7 +1,7 @@
 [forest]
 trees = ["trees"]
 assets = ["assets"]
-theme = ".devenv/istheme"
+theme = "theme"
 home = "epoche-0001"
 url = "https://hejsu.github.io/forest/"
 lang = "en"

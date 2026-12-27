@@ -1,0 +1,13 @@
+Theme adapted from Forester 6.0 (CC0-1.0).
+min.js and preview.min.js: Copyright 2024–2026 The Forester Project Contributors
+(GPL-3.0-or-later). Source and build instructions:
+https://git.sr.ht/~jonsterling/ocaml-forester/tree/6.0
+
+htmx and Idiomorph: 0BSD. KaTeX: MIT.
+Inria Sans: OFL-1.1. Latin Modern Math: GUST Font License.
+Epoche Serif CN: subset of Source Han Serif CN Medium 2.003R (OFL-1.1).
+https://github.com/adobe-fonts/source-han-serif/tree/2.003R/SubsetOTF/CN
+
+link-external.svg: Microsoft VS Code Codicons (CC BY 4.0).
+https://github.com/microsoft/vscode-codicons
+https://creativecommons.org/licenses/by/4.0/
