@@ -23,7 +23,8 @@ jobs:
           name: devenv
           extraPullNames: forester
           skipPush: true
-      - run: nix run nixpkgs#devenv -- -P tex shell -- forester build
+      - name: Build with devenv 2.4.0
+        run: nix run github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#devenv -- -P tex shell -- forester build
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: output/forest
