@@ -1,4 +1,4 @@
-# Epoche's forest
+# epoché forest
 
 For live preview, configure your editor to run `forester lsp` and open
 <http://localhost:8080/>. For a one-time preview, run `devenv up` and open

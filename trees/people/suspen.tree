@@ -1,4 +1,4 @@
-\title{Epoche}
+\title{suspen}
 \taxon{person}
 \meta{institution}{ISCAS}
 \meta{position}{Master’s student}
@@ -6,5 +6,4 @@
 
 \p{
   I’m 苏爽, a master’s student at the Institute of Software, Chinese Academy of Sciences.
-  I write these computer science notes as \em{epoche} and go by \em{hejsu} on GitHub.
 }

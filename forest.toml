@@ -2,6 +2,6 @@
 trees = ["trees"]
 assets = ["assets"]
 theme = "theme"
-home = "epoche-0001"
+home = "home"
 url = "https://hejsu.github.io/forest/"
 lang = "en"

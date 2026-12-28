@@ -1,6 +1,6 @@
 \date{2024-09-26}
 \title{TCP Socket}
-\author{epoche}
+\author{suspen}
 
 \p{
   The TCP socket API lets applications establish a connection and exchange data.
